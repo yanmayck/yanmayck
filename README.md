@@ -29,7 +29,7 @@ Criei a ELLOAI e o CEPI Conecta, cuidando também do deploy e da manutenção. *
 ## Meus projetos
 
 <div align="center">
-<p>São os dois projetos a que mais me dedico.</p>
+<p>São os projetos a que mais me dedico.</p>
 </div>
 
 <table>
@@ -55,6 +55,28 @@ Criei a ELLOAI e o CEPI Conecta, cuidando também do deploy e da manutenção. *
 <p><sub>Publicado no Google Play. Adoção integral pela escola planejada para 2027.</sub></p>
 <p><code>Flutter</code> <code>Dart</code> <code>SQLite</code><br/><code>Supabase</code> <code>PostgreSQL</code></p>
 <p><a href="https://play.google.com/store/apps/details?id=com.cepiconecta.app"><img src="https://img.shields.io/badge/GOOGLE_PLAY-34D399?style=for-the-badge&amp;logoColor=0D1117" alt="Ver no Google Play ↗" /></a></p>
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%" align="center">
+<h3>Vexim</h3>
+<p>Linguagem de descrição de hardware com tipagem explícita e compilador em Rust que gera SystemVerilog sintetizável.</p>
+<p><sub>Rust · SystemVerilog · Yosys</sub></p>
+<p><a href="https://github.com/yanmayck/vexim">Explorar código ↗</a></p>
+</td>
+<td valign="top" width="50%" align="center">
+<h3>RTL Forge</h3>
+<p>Laboratório de hardware digital com um agente de IA que usa os resultados de simulação e síntese para revisar código RTL.</p>
+<p><sub>Python · Docker · Verilator · SymbiYosys</sub></p>
+<p><a href="https://github.com/yanmayck/rtl-forge">Explorar código ↗</a></p>
+</td>
+</tr>
+<tr>
+<td valign="top" colspan="2" align="center">
+<h3>Sistema Fiscal</h3>
+<p>Backend de um ERP multiempresa em FastAPI, com cadastros, emissão simulada de NF-e e geração de DANFE em PDF.</p>
+<p><sub>Python · FastAPI · SQLAlchemy · SQLite</sub></p>
+<p><a href="https://github.com/yanmayck/sistema-fiscal">Explorar código ↗</a></p>
 </td>
 </tr>
 </table>
@@ -189,10 +211,6 @@ Meu foco maior é backend e IA; a experiência em frontend e mobile vem da const
 <a id="code"></a>
 
 ## Outros repositórios
-
-- **RTL Forge** — laboratório de hardware digital com um agente de IA que usa os resultados de simulação e síntese para revisar código RTL. [GitHub](https://github.com/yanmayck/rtl-forge)
-- **Vexim** — linguagem de descrição de hardware com tipagem explícita e compilador em Rust que gera SystemVerilog sintetizável. [GitHub](https://github.com/yanmayck/vexim)
-- **Sistema Fiscal** — backend de um ERP multiempresa em FastAPI, com cadastros, emissão simulada de NF-e e geração de DANFE em PDF. [GitHub](https://github.com/yanmayck/sistema-fiscal)
 
 <table>
 <tr>
