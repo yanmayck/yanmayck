@@ -6,3 +6,11 @@ body[data-theme="green"]{--bg:#0c1210;--panel:#101b15;--line:#284234;--text:#d0e
 @media(max-width:650px){.welcome-layout{gap:16px}.ascii-mark{font-size:9px}.welcome-layout .welcome-name{font-size:24px}.welcome-meta{font-size:10px}.terminal-tabs{padding:0 5px}.terminal-tabs button{font-size:10px;padding:8px 10px}#session-label{font-size:8px}.entry{padding-left:11px}.terminal:fullscreen{padding:0}.terminal-screen{height:clamp(350px,55svh,700px)}.terminal-bottom{font-size:8px}.suggestions{padding:8px 14px}.command-count{display:none}}
 
 .ai-badges{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 24px}.ai-badges img{height:36px;width:160px;flex:0 0 160px;max-width:100%}
+
+.project-motion {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 0 0 14px;
+}

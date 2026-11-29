@@ -35,11 +35,13 @@ A página tem apenas o header e o terminal. Projetos, tecnologias e links aparec
 - Sem dependências, execução de shell, requisições feitas pelo terminal ou coleta de dados.
 - Layout responsivo e animações que respeitam `prefers-reduced-motion`.
 
-## Projetos com código no GitHub
+## Projetos em destaque
 
-- **RTL Forge** — laboratório de hardware digital com simulação, síntese e verificação formal. [GitHub](https://github.com/yanmayck/rtl-forge)
+- **RTL Forge** — laboratório de hardware digital com simulação, síntese e verificação formal. Código fechado.
 - **Vexim** — linguagem de hardware compilada para SystemVerilog por um compilador em Rust. [GitHub](https://github.com/yanmayck/vexim)
-- **Sistema Fiscal** — backend de ERP multiempresa com emissão simulada de NF-e e DANFE em PDF. [GitHub](https://github.com/yanmayck/sistema-fiscal)
+- **Sistema Fiscal** — backend de ERP multiempresa com emissão simulada de NF-e e DANFE em PDF. Código fechado.
+
+Os GIFs destes três projetos também aparecem no README. Para regenerá-los, execute `python scripts/generate_project_motion.py` na raiz, com Pillow instalado. O terminal oculta esses GIFs quando a preferência por movimento reduzido está ativa.
 
 ## Validação realizada
 

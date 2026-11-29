@@ -60,23 +60,29 @@ I built ELLOAI and CEPI Conecta, including deployment and maintenance. **Open to
 <tr>
 <td valign="top" width="50%" align="center">
 <h3>Vexim</h3>
-<p>An explicitly typed hardware description language with a Rust compiler that generates synthesizable SystemVerilog.</p>
-<p><sub>Rust · SystemVerilog · Yosys</sub></p>
+<p><img width="100%" src="./assets/vexim-flow.gif" alt="Vexim source compiling to SystemVerilog through Rust" /></p>
+<p><strong>The language I built to describe hardware.</strong></p>
+<p>Vexim uses explicit types, and its Rust compiler generates synthesizable SystemVerilog.</p>
+<p><code>Rust</code> <code>SystemVerilog</code> <code>Yosys</code></p>
 <p><a href="https://github.com/yanmayck/vexim">Explore code ↗</a></p>
 </td>
 <td valign="top" width="50%" align="center">
 <h3>RTL Forge</h3>
-<p>A digital hardware lab with an AI agent that uses simulation and synthesis results to revise RTL code.</p>
-<p><sub>Python · Docker · Verilator · SymbiYosys</sub></p>
-<p><a href="https://github.com/yanmayck/rtl-forge">Explore code ↗</a></p>
+<p><img width="100%" src="./assets/rtl-forge-flow.gif" alt="A cursor moving through clk, valid and ready in an illustrative simulation" /></p>
+<p><strong>Simulation, synthesis and formal verification for digital circuits.</strong></p>
+<p>An AI agent uses simulation and synthesis diagnostics to revise RTL code.</p>
+<p><code>Python</code> <code>Docker</code> <code>Verilator</code> <code>SymbiYosys</code></p>
+<p><sub>Closed source</sub></p>
 </td>
 </tr>
 <tr>
 <td valign="top" colspan="2" align="center">
 <h3>Sistema Fiscal</h3>
-<p>A multi-tenant ERP backend built with FastAPI, with business records, simulated Brazilian electronic invoicing (NF-e), and DANFE PDF generation.</p>
-<p><sub>Python · FastAPI · SQLAlchemy · SQLite</sub></p>
-<p><a href="https://github.com/yanmayck/sistema-fiscal">Explore code ↗</a></p>
+<p><img width="480" src="./assets/sistema-fiscal-flow.gif" alt="NF-e XML and DANFE PDF generation from the API" /></p>
+<p><strong>A fiscal ERP for multiple companies.</strong></p>
+<p>A FastAPI backend with business records, simulated Brazilian electronic invoicing (NF-e), and DANFE PDF generation.</p>
+<p><code>Python</code> <code>FastAPI</code> <code>SQLAlchemy</code> <code>SQLite</code></p>
+<p><sub>Closed source</sub></p>
 </td>
 </tr>
 </table>

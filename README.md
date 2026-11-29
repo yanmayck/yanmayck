@@ -60,23 +60,29 @@ Criei a ELLOAI e o CEPI Conecta, cuidando também do deploy e da manutenção. *
 <tr>
 <td valign="top" width="50%" align="center">
 <h3>Vexim</h3>
-<p>Linguagem de descrição de hardware com tipagem explícita e compilador em Rust que gera SystemVerilog sintetizável.</p>
-<p><sub>Rust · SystemVerilog · Yosys</sub></p>
+<p><img width="100%" src="./assets/vexim-flow.gif" alt="Compilação de Vexim para SystemVerilog pelo compilador em Rust" /></p>
+<p><strong>A linguagem que criei para descrever hardware.</strong></p>
+<p>A tipagem é explícita e o compilador em Rust gera SystemVerilog sintetizável.</p>
+<p><code>Rust</code> <code>SystemVerilog</code> <code>Yosys</code></p>
 <p><a href="https://github.com/yanmayck/vexim">Explorar código ↗</a></p>
 </td>
 <td valign="top" width="50%" align="center">
 <h3>RTL Forge</h3>
-<p>Laboratório de hardware digital com um agente de IA que usa os resultados de simulação e síntese para revisar código RTL.</p>
-<p><sub>Python · Docker · Verilator · SymbiYosys</sub></p>
-<p><a href="https://github.com/yanmayck/rtl-forge">Explorar código ↗</a></p>
+<p><img width="100%" src="./assets/rtl-forge-flow.gif" alt="Cursor percorrendo os sinais clk, valid e ready em uma simulação ilustrativa" /></p>
+<p><strong>Simulação, síntese e verificação formal de circuitos.</strong></p>
+<p>Um agente de IA usa os diagnósticos de simulação e síntese para revisar código RTL.</p>
+<p><code>Python</code> <code>Docker</code> <code>Verilator</code> <code>SymbiYosys</code></p>
+<p><sub>Código fechado</sub></p>
 </td>
 </tr>
 <tr>
 <td valign="top" colspan="2" align="center">
 <h3>Sistema Fiscal</h3>
-<p>Backend de um ERP multiempresa em FastAPI, com cadastros, emissão simulada de NF-e e geração de DANFE em PDF.</p>
-<p><sub>Python · FastAPI · SQLAlchemy · SQLite</sub></p>
-<p><a href="https://github.com/yanmayck/sistema-fiscal">Explorar código ↗</a></p>
+<p><img width="480" src="./assets/sistema-fiscal-flow.gif" alt="Geração de NF-e em XML e DANFE em PDF a partir da API" /></p>
+<p><strong>Um ERP fiscal para várias empresas.</strong></p>
+<p>Backend em FastAPI com cadastros, emissão simulada de NF-e e geração de DANFE em PDF.</p>
+<p><code>Python</code> <code>FastAPI</code> <code>SQLAlchemy</code> <code>SQLite</code></p>
+<p><sub>Código fechado</sub></p>
 </td>
 </tr>
 </table>

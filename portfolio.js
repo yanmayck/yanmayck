@@ -21,6 +21,8 @@ const projects={
  ]},
  vexim:{
   name:'Vexim',
+  motion:'assets/vexim-flow.gif',
+  motionAlt:()=>t('Compilação de Vexim para SystemVerilog pelo compilador em Rust','Vexim source compiling to SystemVerilog through Rust'),
   url:'https://github.com/yanmayck/vexim',
   stack:'Rust · Vexim · SystemVerilog · Yosys · Icarus Verilog',
   description:()=>t('Criei uma linguagem de descrição de hardware com tipagem explícita. O compilador, escrito em Rust, gera SystemVerilog sintetizável.','I built an explicitly typed hardware description language. Its Rust compiler generates synthesizable SystemVerilog.'),
@@ -32,10 +34,11 @@ const projects={
  },
  'rtl-forge':{
   name:'RTL Forge',
-  url:'https://github.com/yanmayck/rtl-forge',
+  motion:'assets/rtl-forge-flow.gif',
+  motionAlt:()=>t('Cursor percorrendo os sinais clk, valid e ready em uma simulação ilustrativa','A cursor moving through clk, valid and ready in an illustrative simulation'),
   stack:'Python · SystemVerilog · Docker · Verilator · Icarus Verilog · Yosys · SymbiYosys',
   description:()=>t('Montei um laboratório para simular, sintetizar e verificar circuitos digitais, com um agente de IA que usa os resultados para revisar o RTL.','I built a lab to simulate, synthesize and verify digital circuits, with an AI agent that uses the results to revise RTL.'),
-  status:()=>t('laboratório de hardware digital','digital hardware lab'),
+  status:()=>t('laboratório de hardware digital · código fechado','digital hardware lab · closed source'),
   details:()=>[
    [t('Verificação','Verification'),t('O laboratório roda testes de blocos como FIFO, UART e SPI em Docker. A FIFO também passa por verificação formal.','The lab runs tests for blocks such as a FIFO, UART and SPI in Docker. The FIFO also undergoes formal verification.')],
    [t('Agente de IA','AI agent'),t('O agente usa diagnósticos das ferramentas para revisar código em SystemVerilog ou Vexim.','The agent uses tool diagnostics to revise SystemVerilog or Vexim code.')]
@@ -43,10 +46,11 @@ const projects={
  },
  'sistema-fiscal':{
   name:'Sistema Fiscal',
-  url:'https://github.com/yanmayck/sistema-fiscal',
+  motion:'assets/sistema-fiscal-flow.gif',
+  motionAlt:()=>t('Geração de NF-e em XML e DANFE em PDF a partir da API','NF-e XML and DANFE PDF generation from the API'),
   stack:'Python · FastAPI · SQLAlchemy · Alembic · SQLite · nfelib · BrazilFiscalReport',
   description:()=>t('Estou construindo o backend de um ERP multiempresa para gerenciar cadastros e notas fiscais eletrônicas.','I’m building a multi-tenant ERP backend for managing business records and Brazilian electronic invoices.'),
-  status:()=>t('backend de ERP fiscal','fiscal ERP backend'),
+  status:()=>t('backend de ERP fiscal · código fechado','fiscal ERP backend · closed source'),
   details:()=>[
    [t('Cadastros','Business records'),t('A API separa os dados por empresa e gerencia clientes, fornecedores e produtos.','The API keeps each company’s data separate and manages customers, suppliers and products.')],
    [t('NF-e','Electronic invoicing'),t('O fluxo gera XML de NF-e e DANFE em PDF, com autorização e cancelamento simulados para desenvolvimento.','The workflow generates NF-e XML and DANFE PDFs, with simulated authorization and cancellation for development.')]
@@ -69,7 +73,39 @@ function welcome(target){paragraph(target,'yan@portfolio ~','welcome-pre');const
 function about(target){paragraph(target,'about.txt','output-title');paragraph(target,t('Sou o Yan. Estou no terceiro ano do ensino médio e pretendo cursar Ciência da Computação.','I’m Yan. I’m in my final year of high school and plan to study Computer Science.'));paragraph(target,t('Criei a ELLOAI e o CEPI Conecta, cuidando também do deploy e da manutenção. Python é a linguagem com que mais trabalho. Para APIs web, costumo usar Next.js.','I built ELLOAI and CEPI Conecta, including deployment and maintenance. Python is the language I use most. For web APIs, I usually use Next.js.'));paragraph(target,t('Estou aberto a oportunidades em desenvolvimento. Também estou aprendendo C++.','I’m open to software development opportunities. I’m also learning C++.'));choices(target,[[t('ver projetos','see projects'),'projetos'],['stack','stack']]);}
 function row(target,name,description,command){const button=el('button',undefined,'file-row');button.type='button';button.dataset.command=command;button.append(el('span',name,'file-name'),el('span',description,'file-desc'),el('span','↵','file-arrow'));target.append(button);}
 function listProjects(target){paragraph(target,'~/projects','output-title');const list=el('div',undefined,'file-list');row(list,'elloai/',t('atendimento com IA pelo WhatsApp','WhatsApp AI customer service'),'cd elloai');row(list,'cepi/',t('o aplicativo da minha escola','my school’s app'),'cd cepi');row(list,'vexim/',t('minha linguagem de descrição de hardware','my hardware description language'),'cd vexim');row(list,'rtl-forge/',t('laboratório de hardware digital com IA','digital hardware lab with AI'),'cd rtl-forge');row(list,'sistema-fiscal/',t('ERP multiempresa e emissão de NF-e','multi-tenant ERP and electronic invoicing'),'cd sistema-fiscal');row(list,'furry-friends',t('gestão de banho e tosa · código público','pet grooming management · public code'),'furry-friends');row(list,'meta-educacao',t('plataforma educacional · código público','educational platform · public code'),'meta-educacao');target.append(list);paragraph(target,t('Clique em um projeto ou digite cd seguido do nome.','Click a project or type cd followed by its name.'),'output-text muted small');}
-function project(target,key){const data=projects[key];const top=el('div',undefined,'project-top');if(data.image){const image=el('img');image.src=data.image;image.alt=data.name;top.append(image);}const title=el('div');title.append(el('h2',data.name,'output-title'),el('p',data.status(),'muted small'));top.append(title);target.append(top);paragraph(target,data.description());paragraph(target,data.stack,'output-text muted small');data.details().forEach(([heading,body])=>{target.append(el('h3',heading,'output-heading'));paragraph(target,body);});links(target,[[key==='elloai'?'elloai.com.br ↗':key==='cepi'?'Google Play ↗':'GitHub ↗',data.url]]);choices(target,[[t('voltar aos projetos','back to projects'),'cd ..'],['stack','stack']]);}
+function project(target,key){
+ const data=projects[key];
+ const top=el('div',undefined,'project-top');
+ if(data.image){
+  const image=el('img');
+  image.src=data.image;
+  image.alt=data.name;
+  top.append(image);
+ }
+ const title=el('div');
+ title.append(el('h2',data.name,'output-title'),el('p',data.status(),'muted small'));
+ top.append(title);
+ target.append(top);
+ paragraph(target,data.description());
+ if(data.motion&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const motion=el('img',undefined,'project-motion');
+  motion.src=data.motion;
+  motion.alt=data.motionAlt();
+  motion.width=600;
+  motion.height=216;
+  target.append(motion);
+ }
+ paragraph(target,data.stack,'output-text muted small');
+ data.details().forEach(([heading,body])=>{
+  target.append(el('h3',heading,'output-heading'));
+  paragraph(target,body);
+ });
+ if(data.url){
+  const label=key==='elloai'?'elloai.com.br ↗':key==='cepi'?'Google Play ↗':'GitHub ↗';
+  links(target,[[label,data.url]]);
+ }
+ choices(target,[[t('voltar aos projetos','back to projects'),'cd ..'],['stack','stack']]);
+}
 function stack(target){paragraph(target,'stack.txt','output-title');const rows=[['backend','Python · FastAPI · FastAPI Users · Pydantic · SQLAlchemy · Next.js'],[t('agentes','agents'),'Agno · Gemini · LangChain · LangGraph · CrewAI · OpenAI SDK'],[t('busca/IA','search/AI'),'Embeddings · pgvector · RAG · pg_trgm · '+t('busca híbrida','hybrid search')],[t('execução','execution'),'Tool calling · Inngest · '+t('memória de conversas','conversation memory')],['dados','PostgreSQL · Prisma · Supabase · Redis · SQLite · pgvector'],['web/mobile','React · Tailwind · shadcn/ui · Flutter · Dart · Provider'],['infra','Linux · Docker Compose · Nginx · GitHub Actions'],['cloud','Cloud Run · Compute Engine · Cloud Storage'],['automação','Selenium · PyAutoGUI'],['rotina','Git · Bash · pnpm · uv · Nx · Postman'],[t('estudando','learning'),'C++']];const dl=el('dl',undefined,'stack-list');rows.forEach(([label,value])=>dl.append(el('dt',label),el('dd',value)));target.append(dl);paragraph(target,t('Meu foco é backend e IA. A experiência com frontend e mobile vem dos meus projetos. Também já usei Django e Flask.','My focus is backend and AI. My frontend and mobile experience comes from my projects. I’ve also used Django and Flask.'),'output-text muted');paragraph(target,t('Uso IA no desenvolvimento. A escolha das ferramentas depende do projeto.','I use AI in development. Tool choices depend on the project.'),'output-text muted small');choices(target,[['cat ai.txt','ia']]);}
 function aiStack(target){paragraph(target,'ai.txt','output-title');paragraph(target,t('Os frameworks que já usei e o que entra no atendimento da ELLOAI.','Frameworks I have used and the components behind ELLOAI’s customer service.'),'output-text muted');
  const badges=el('div',undefined,'ai-badges');[['agno','Agno'],['gemini','Gemini'],['openai','OpenAI'],['inngest','Inngest'],['langchain','LangChain'],['langgraph','LangGraph'],['crewai','CrewAI'],['pgvector','pgvector · PostgreSQL']].forEach(([file,label])=>{const image=el('img');image.src=stackBadgeAssets[file];image.alt=label;image.width=160;image.height=36;badges.append(image);});target.append(badges);
