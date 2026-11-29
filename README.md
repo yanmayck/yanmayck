@@ -190,6 +190,10 @@ Meu foco maior é backend e IA; a experiência em frontend e mobile vem da const
 
 ## Outros repositórios
 
+- **RTL Forge** — laboratório de hardware digital com um agente de IA que usa os resultados de simulação e síntese para revisar código RTL. [GitHub](https://github.com/yanmayck/rtl-forge)
+- **Vexim** — linguagem de descrição de hardware com tipagem explícita e compilador em Rust que gera SystemVerilog sintetizável. [GitHub](https://github.com/yanmayck/vexim)
+- **Sistema Fiscal** — backend de um ERP multiempresa em FastAPI, com cadastros, emissão simulada de NF-e e geração de DANFE em PDF. [GitHub](https://github.com/yanmayck/sistema-fiscal)
+
 <table>
 <tr>
 <td width="50%" valign="top">

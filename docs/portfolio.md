@@ -23,7 +23,7 @@ A página tem apenas o header e o terminal. Projetos, tecnologias e links aparec
 
 - `help`, `sobre` / `about`, `projetos` / `projects`, `stack`, `contato` / `contact`.
 - `ia`, `ai`, `stack ia` ou `cat ai.txt` mostram frameworks, SDKs, embeddings, pgvector, RAG, busca híbrida, memória, ferramentas e orquestração. Logos locais com origem documentada em `assets/ai/README.md`.
-- `ls`, `pwd`, `cd elloai`, `cd cepi`, `cd ..`, `cd ~`.
+- `ls`, `pwd`, `cd elloai`, `cd cepi`, `cd vexim`, `cd rtl-forge`, `cd sistema-fiscal`, `cd ..`, `cd ~`.
 - `cat about.txt`, `cat stack.txt`, `cat README.md`.
 - Histórico com ↑/↓, sugestões ao digitar e autocomplete que alterna opções com Tab.
 - `tree` mostra os arquivos; `history` lista os comandos da sessão.
@@ -34,6 +34,12 @@ A página tem apenas o header e o terminal. Projetos, tecnologias e links aparec
 - Alternância PT/EN, inclusive dentro de um projeto.
 - Sem dependências, execução de shell, requisições feitas pelo terminal ou coleta de dados.
 - Layout responsivo e animações que respeitam `prefers-reduced-motion`.
+
+## Projetos com código no GitHub
+
+- **RTL Forge** — laboratório de hardware digital com simulação, síntese e verificação formal. [GitHub](https://github.com/yanmayck/rtl-forge)
+- **Vexim** — linguagem de hardware compilada para SystemVerilog por um compilador em Rust. [GitHub](https://github.com/yanmayck/vexim)
+- **Sistema Fiscal** — backend de ERP multiempresa com emissão simulada de NF-e e DANFE em PDF. [GitHub](https://github.com/yanmayck/sistema-fiscal)
 
 ## Validação realizada
 
